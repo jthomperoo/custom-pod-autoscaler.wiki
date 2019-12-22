@@ -1,0 +1,4 @@
+- [[Home|Home]]
+- Reference
+  - [[Installation|Installation]]
+  - [[Configuration|Configuration]]
