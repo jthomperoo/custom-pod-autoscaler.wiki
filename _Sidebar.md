@@ -2,5 +2,7 @@
 - Reference
   - [[Installation|Installation]]
   - [[Configuration|Configuration]]
-- [[Getting started|Getting started]]
+- User Guide
+  - [[Overview|Overview]]
+  - [[Getting started|Getting started]]
 - [[FAQ|FAQ]]
