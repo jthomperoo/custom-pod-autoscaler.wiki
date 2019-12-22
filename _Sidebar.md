@@ -3,3 +3,4 @@
   - [[Installation|Installation]]
   - [[Configuration|Configuration]]
 - [[Getting started|Getting started]]
+- [[FAQ|FAQ]]
