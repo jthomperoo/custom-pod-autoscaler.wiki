@@ -1,8 +1,8 @@
 - [[Home|Home]]
 - Reference
-  - [[Installation|Installation]]
   - [[Configuration|Configuration]]
 - User Guide
   - [[Overview|Overview]]
+  - [[Installation|Installation]]
   - [[Getting started|Getting started]]
 - [[FAQ|FAQ]]
